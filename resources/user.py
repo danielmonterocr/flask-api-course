@@ -23,4 +23,4 @@ class UserRegister(Resource):
         user = UserModel(**data)
         user.save_to_db()
 
-        return {'message': "User created succesfully."}, 201
+        return {'message': "User created successfully."}, 201
